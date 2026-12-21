@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Король коридоров 3D — Официальный сайт разработчика</title>
+    <meta name="description" content="Официальная страница мобильной игры «Король коридоров 3D» для Android (RuStore). Контакты поддержки и политика конфиденциальности.">
+    <style>
+        :root {
+            --bg: #0f1020;
+            --card: #191c3a;
+            --card-inner: #12152e;
+            --border: #4f59a3;
+            --gold: #ffd93d;
+            --gold-dark: #8a5e00;
+            --text: #eef1ff;
+            --muted: #b6bde8;
+            --link: #70c3ff;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: var(--bg);
+            background-image:
+                linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+            background-size: 20px 20px;
+            color: var(--text);
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            padding: 28px 16px 48px;
+        }
+        .wrap { max-width: 760px; margin: 0 auto; }
+        .card {
+            background: var(--card);
+            border: 3px solid var(--border);
+            border-radius: 10px;
+            padding: 28px 24px;
+            box-shadow: 0 8px 0 #080a18, 0 18px 36px rgba(0,0,0,0.45);
+            margin-bottom: 20px;
+        }
+        .badge-row {
+            display: flex; flex-wrap: wrap; gap: 8px;
+            margin-bottom: 14px;
+        }
+        .badge {
+            display: inline-block;
+            background: var(--card-inner);
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            padding: 4px 10px;
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--gold);
+        }
+        h1 {
+            font-size: 28px;
+            color: var(--gold);
+            text-shadow: 0 3px 0 var(--gold-dark);
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+        h2 {
+            font-size: 19px;
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+        p { color: var(--text); margin-bottom: 12px; }
+        .muted { color: var(--muted); font-size: 14px; }
+        .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 15px;
+            padding: 12px 20px;
+            border-radius: 7px;
+            border: 2px solid #121428;
+            transition: transform 0.08s ease;
+        }
+        .btn:active { transform: translateY(2px); }
+        .btn-primary {
+            background: linear-gradient(180deg, #ffe055 0%, #f0b400 100%);
+            color: #16182c;
+            box-shadow: 0 4px 0 #8a5e00;
+        }
+        .btn-secondary {
+            background: #252b58;
+            color: var(--text);
+            border-color: var(--border);
+            box-shadow: 0 4px 0 #0a0c1d;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            margin-top: 12px;
+        }
+        .info-box {
+            background: var(--card-inner);
+            border: 2px solid #353d78;
+            border-radius: 7px;
+            padding: 12px 14px;
+        }
+        .info-label {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            color: var(--muted);
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+        .info-val { font-size: 15px; font-weight: 700; word-break: break-word; }
+        a { color: var(--link); }
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+            margin-top: 24px;
+        }
+    </style>
+</head>
+<body>
+    <main class="wrap">
+        <section class="card">
+            <div class="badge-row">
+                <span class="badge">12+</span>
+                <span class="badge">Android · RuStore</span>
+                <span class="badge">ru.korolkoridora.game</span>
+            </div>
+            <h1>👑 Король коридоров 3D</h1>
+            <p>Официальный сайт разработчика мобильного 3D-раннера «Король коридоров 3D». Беги по школьным локациям, уклоняйся от препятствий, отвечай на вопросы учителей, собирай монеты и открывай скины!</p>
+            <div class="btn-row">
+                <a class="btn btn-primary" href="privacy.html">Политика конфиденциальности</a>
+                <a class="btn btn-secondary" href="mailto:korolikoridora3d.support@gmail.com">Написать в поддержку</a>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Информация о разработчике и приложении</h2>
+            <div class="info-grid">
+                <div class="info-box">
+                    <div class="info-label">Разработчик</div>
+                    <div class="info-val">Некрасов Сергей Геннадьевич (самозанятый)</div>
+                </div>
+                <div class="info-box">
+                    <div class="info-label">Email поддержки</div>
+                    <div class="info-val"><a href="mailto:korolikoridora3d.support@gmail.com">korolikoridora3d.support@gmail.com</a></div>
+                </div>
+                <div class="info-box">
+                    <div class="info-label">Возрастной рейтинг</div>
+                    <div class="info-val">12+</div>
+                </div>
+                <div class="info-box">
+                    <div class="info-label">Документы</div>
+                    <div class="info-val"><a href="privacy.html">Политика конфиденциальности</a></div>
+                </div>
+            </div>
+            <p class="muted" style="margin-top: 14px; margin-bottom: 0;">
+                Приложение распространяется бесплатно и содержит добровольную рекламу с вознаграждением от Рекламной сети Яндекса (РСЯ).
+            </p>
+        </section>
+
+        <footer>
+            © 2026 Некрасов Сергей Геннадьевич · «Король коридоров 3D»
+        </footer>
+    </main>
+</body>
+</html>
